@@ -1,0 +1,25 @@
+# Fdb version 4
+["xdvipdfmx"] 1770854855.78216 "HelloWorld.xdv" "HelloWorld.pdf" "HelloWorld" 1770854856.71484 0
+  "HelloWorld.xdv" 1770854855 584 229ba1833169958adec9f5156c1c811b "xelatex"
+  (generated)
+  "HelloWorld.pdf"
+  (rewritten before read)
+["xelatex"] 1770854837.19185 "c:/LaTeX/HelloWorld.tex" "HelloWorld.xdv" "HelloWorld" 1770854856.71358 0
+  "C:/Users/ruoya/AppData/Local/MiKTeX/miktex/data/le/xetex/xelatex.fmt" 1770854854 27177090 d0ddff39e8c0c8dc6e053db073f1ae37 ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty" 1734114575 7984 7dbb9280f03c0a315425f1b4f35d43ee ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/generic/iftex/ifvtex.sty" 1734114575 1057 525c2192b5febbd8c1f662c9468335bb ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/base/article.cls" 1761900684 20144 b966087dda3b194755eb460d32e2ef75 ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/base/inputenc.sty" 1761900684 5048 0270515b828149155424600fd2d58ac5 ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/base/size11.clo" 1761900684 8464 f339f4d5391fbe0425b2d94c90e6819e ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.cfg" 1578053545 1104 7ac475a4e3466b0b43e138e9356bda83 ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.sty" 1578053545 42759 9cf6c5257b1bc7af01a58859749dd37a ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/keyval.sty" 1749322634 2671 d9941f4bf4750e9b0603c9a2ec54693b ""
+  "C:/Users/ruoya/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backend-xetex.def" 1761202581 32682 e8e9b6eadc6ea167c7d41a9120ebbad7 ""
+  "HelloWorld.aux" 1770854855 32 3985256e7290058c681f74d7a3565a19 "xelatex"
+  "HelloWorld.tex" 1769767036 221 b9aa6574d355313b3fe08d55adac57a0 ""
+  "c:/LaTeX/HelloWorld.tex" 1769767036 221 b9aa6574d355313b3fe08d55adac57a0 ""
+  (generated)
+  "HelloWorld.aux"
+  "HelloWorld.log"
+  "HelloWorld.xdv"
+  (rewritten before read)
